@@ -52,6 +52,23 @@ También se investigarán recursos relacionados con GNS3 y Netmiko, así como co
 
 **Siguiente paso:** Completar la documentación de redes y comunidades, evaluar la confiabilidad de los recursos consultados, organizar las evidencias y actualizar los archivos de la práctica.
 
+### Práctica 5. Mi primer script en Python para la automatización de redes
+
+**Estado:** En proceso.
+
+**Propósito:** Pasar de representar dispositivos con Python a enviarles configuraciones. Desde el Network Automation Container (NAC) de GNS3, un script se conecta por Telnet al router Cisco IOSv R1 y lo configura automáticamente.
+
+**Actividades realizadas:**
+
+- Se creó en GNS3 el proyecto `MiPrimerScript` con NAC, NAT Cloud, Ethernet switch, switch IOSvL2 y router IOSv.
+- Se configuró DHCP en el NAC y se asignó la IP 192.168.122.70 a la interfaz Gi0/0 de R1.
+- Se habilitó el acceso Telnet en R1 con usuario local y contraseña de enable.
+- Se desarrolló el script `src/automatizacion_telnet.py` con `telnetlib`, que crea las interfaces Loopback0 (1.1.1.1) y Loopback1 (2.2.2.2) y configura OSPF en el área 0.
+
+**Relación con el proyecto integrador:** Es la primera interacción automatizada con un dispositivo de red. Sienta la base para usar después herramientas más seguras como SSH y Netmiko.
+
+La documentación completa, la tabla de pruebas y las evidencias están en `docs/practica-05/`.
+
 ## Estructura de la documentación
 
 La documentación de la Práctica 4 se encuentra en la carpeta `docs/practica-04/` e incluye los siguientes archivos:
