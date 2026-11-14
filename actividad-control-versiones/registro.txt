@@ -1,0 +1,15 @@
+ACTIVIDAD: SISTEMA DE CONTROL DE VERSIONES
+Versión 1
+El control de versiones permite registrar los cambios realizados
+en los archivos de un proyecto de software.
+Equipo:
+Integrantes: Juan Jose Acevedo Media, Leslye Alejandra Bello Guerrero, Genesis Alejandra Conde Gomez, Ehulises Giovanny Araiza Obispo.
+
+________________________________________________________________________________________________________________________________________
+Versión 2
+Git permite conservar un historial de cambios y recuperar
+versiones anteriores de los archivos.
+-----------------------------------------------------------------------------------------------------------------------------------------
+Versión 3
+Las ramas permiten desarrollar modificaciones de manera
+independiente antes de integrarlas al proyecto principal.
