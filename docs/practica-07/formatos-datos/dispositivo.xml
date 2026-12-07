@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dispositivo>
+  <id>1</id>
+  <nombre>R1</nombre>
+  <tipo>Router</tipo>
+  <ip>192.168.122.20</ip>
+  <estado>Activo</estado>
+  <modelo>Cisco IOSv</modelo>
+  <interfaces>
+    <interfaz>GigabitEthernet0/0</interfaz>
+    <interfaz>GigabitEthernet0/1</interfaz>
+  </interfaces>
+</dispositivo>

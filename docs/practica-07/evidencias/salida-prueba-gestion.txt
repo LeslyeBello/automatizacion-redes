@@ -1,0 +1,10 @@
+Dispositivos cargados: 7
+IDs únicos: True
+Dispositivo con ID 1: {'id': 1, 'nombre': 'R1', 'tipo': 'Router', 'ip': '192.168.122.20', 'estado': 'Activo', 'modelo': 'Cisco IOSv', 'funcion': 'Router principal; administración por Gi0/0 (red NAT de GNS3)'}
+   1  R1                   válido
+   2  R2                   válido
+   3  S1                   válido
+   4  NetworkAutomation-1  válido
+   5  PC1                  válido
+   6  PC-A                 válido
+   7  PC-B                 válido

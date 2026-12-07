@@ -1,0 +1,9 @@
+id: 1
+nombre: R1
+tipo: Router
+ip: 192.168.122.20
+estado: Activo
+modelo: Cisco IOSv
+interfaces:
+  - GigabitEthernet0/0
+  - GigabitEthernet0/1
