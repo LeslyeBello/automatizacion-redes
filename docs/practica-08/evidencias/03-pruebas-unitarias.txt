@@ -1,0 +1,30 @@
+test_actualizar (test_api.TestApiDispositivos.test_actualizar) ... ok
+test_actualizar_inexistente (test_api.TestApiDispositivos.test_actualizar_inexistente) ... ok
+test_crear_guarda_en_archivo (test_api.TestApiDispositivos.test_crear_guarda_en_archivo) ... ok
+test_crear_incompleto (test_api.TestApiDispositivos.test_crear_incompleto) ... ok
+test_crear_ip_repetida (test_api.TestApiDispositivos.test_crear_ip_repetida) ... ok
+test_crear_sin_json (test_api.TestApiDispositivos.test_crear_sin_json) ... ok
+test_eliminar (test_api.TestApiDispositivos.test_eliminar) ... ok
+test_inicio (test_api.TestApiDispositivos.test_inicio) ... ok
+test_listar (test_api.TestApiDispositivos.test_listar) ... ok
+test_obtener_existente_e_inexistente (test_api.TestApiDispositivos.test_obtener_existente_e_inexistente) ... ok
+test_buscar_dispositivo_existente (test_gestion_datos.TestGestionDatos.test_buscar_dispositivo_existente) ... ok
+test_buscar_dispositivo_inexistente (test_gestion_datos.TestGestionDatos.test_buscar_dispositivo_inexistente) ... ok
+test_buscar_en_lista_vacia (test_gestion_datos.TestGestionDatos.test_buscar_en_lista_vacia) ... ok
+test_cargar_archivo_inexistente (test_gestion_datos.TestGestionDatos.test_cargar_archivo_inexistente) ... ok
+test_cargar_dispositivos (test_gestion_datos.TestGestionDatos.test_cargar_dispositivos) ... ok
+test_ids_repetidos (test_gestion_datos.TestGestionDatos.test_ids_repetidos) ... ok
+test_json_del_proyecto (test_gestion_datos.TestGestionDatos.test_json_del_proyecto)
+El archivo real del proyecto es válido: IDs únicos y datos completos. ... ok
+test_validar_campo_tipo_incorrecto (test_gestion_datos.TestGestionDatos.test_validar_campo_tipo_incorrecto) ... ok
+test_validar_dispositivo_correcto (test_gestion_datos.TestGestionDatos.test_validar_dispositivo_correcto) ... ok
+test_validar_dispositivo_incompleto (test_gestion_datos.TestGestionDatos.test_validar_dispositivo_incompleto) ... ok
+test_validar_estado_desconocido (test_gestion_datos.TestGestionDatos.test_validar_estado_desconocido) ... ok
+test_validar_ip_formato_invalido (test_gestion_datos.TestGestionDatos.test_validar_ip_formato_invalido) ... ok
+test_validar_ip_vacia (test_gestion_datos.TestGestionDatos.test_validar_ip_vacia) ... ok
+test_validar_nombre_vacio (test_gestion_datos.TestGestionDatos.test_validar_nombre_vacio) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.017s
+
+OK
