@@ -1,4 +1,4 @@
-"""Pruebas de la API Flask (Práctica 9-10) con el cliente de pruebas de Flask.
+"""Pruebas de la API Flask (Prácticas 9-10 y 11-12) con el cliente de pruebas de Flask.
 Usan una copia temporal de los datos para no modificar data/dispositivos.json."""
 import json
 import tempfile
@@ -77,6 +77,34 @@ class TestApiDispositivos(unittest.TestCase):
         self.assertEqual(self.cliente.delete("/api/dispositivos/1").status_code, 200)
         self.assertEqual(self.cliente.get("/api/dispositivos/1").status_code, 404)
         self.assertEqual(self.cliente.delete("/api/dispositivos/1").status_code, 404)
+
+    # --- Manejo de errores (Práctica 11-12) ---------------------------
+    def test_404_con_mensaje(self):
+        r = self.cliente.get("/api/dispositivos/99")
+        self.assertEqual(r.status_code, 404)
+        self.assertEqual(r.get_json()["error"], "Dispositivo no encontrado")
+        self.assertIn("99", r.get_json()["mensaje"])
+
+    def test_json_invalido(self):
+        r = self.cliente.post("/api/dispositivos", data='{"nombre": "R5",',
+                              content_type="application/json")
+        self.assertEqual(r.status_code, 400)
+        self.assertEqual(r.get_json()["error"], "JSON inválido")
+
+    def test_incompleto_indica_campos(self):
+        r = self.cliente.post("/api/dispositivos", json={"nombre": "R5"})
+        self.assertEqual(r.status_code, 400)
+        self.assertIn("tipo, ip, estado", r.get_json()["mensaje"])
+
+    def test_metodo_no_permitido(self):
+        r = self.cliente.delete("/api/dispositivos")
+        self.assertEqual(r.status_code, 405)
+        self.assertEqual(r.get_json()["error"], "Método no permitido")
+
+    def test_ruta_inexistente(self):
+        r = self.cliente.get("/api/routers")
+        self.assertEqual(r.status_code, 404)
+        self.assertEqual(r.get_json()["error"], "Recurso no encontrado")
 
 
 if __name__ == "__main__":
